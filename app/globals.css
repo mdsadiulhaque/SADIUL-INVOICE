@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:"Segoe UI","Noto Sans Bengali",system-ui,sans-serif;background:#e8ecf2;color:#14213d}
+main{display:flex;gap:24px;padding:16px;align-items:flex-start;flex-wrap:wrap}
+.form{flex:1 1 300px;max-width:420px;display:grid;gap:10px;min-width:0}
+label{display:grid;gap:3px;font-size:13px}
+input,select,button{font:inherit;padding:7px;border:1px solid #aab4c5;border-radius:4px;background:#fff;color:inherit;min-width:0}
+button{cursor:pointer}button.on{background:#14213d;color:#fff}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+details,.item{display:grid;gap:8px;background:#fff;padding:10px;border-radius:6px}
+details>*{margin-top:8px}
+.preview{flex:1 1 320px;overflow:auto;max-width:100%}
+.sheet{width:210mm;background:#fff}
+.copy{position:relative;isolation:isolate;height:148mm;padding:7mm 10mm;overflow:hidden;font-size:11px;display:flex;flex-direction:column;gap:1.5mm}
+.copy+.copy{border-top:1px dashed #555}
+.mark{position:absolute;inset:0;margin:auto;object-fit:contain;z-index:-1;pointer-events:none}
+header{display:flex;gap:4mm;align-items:center;border-bottom:2px solid #14213d;padding-bottom:2mm}
+header img{width:14mm;height:14mm;object-fit:contain}header div{flex:1}
+h3{text-align:center;font-size:14px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:1mm 6mm}
+table{width:100%;border-collapse:collapse}th,td{border:1px solid #8793a8;padding:1mm 1.5mm;text-align:left;overflow-wrap:anywhere}
+.sum{text-align:right}
+footer{margin-top:auto;display:flex;justify-content:space-between;padding-top:8mm}
+footer span{border-top:1px solid #14213d;padding:1mm 4mm 0}
+@media(max-width:800px){.sheet{zoom:.45}}
+@page{size:A4 portrait;margin:0}
+@media print{
+ body{background:#fff}.form{display:none}main{display:block;padding:0}
+ .preview{overflow:visible}.sheet{zoom:1}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
